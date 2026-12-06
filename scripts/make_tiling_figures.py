@@ -49,7 +49,7 @@ def log_y(ax):
 OUT.mkdir(exist_ok=True)
 
 # Fig. 2: the six loop orders.
-fig, ax = plt.subplots(figsize=(3.45, 1.9))
+fig, ax = plt.subplots(figsize=(3.45, 1.8))
 for kernel, color, style in (("ijk", BLUE, "-"), ("jik", BLUE, "--"), ("kij", ORANGE, "-"),
                              ("ikj", ORANGE, "--"), ("jki", AQUA, "-"), ("kji", AQUA, "--")):
     xs, ys = zip(*series("win_scalar", kernel, sizes=MAIN))
@@ -67,7 +67,7 @@ fig.savefig(OUT / "t1_orders.png")
 plt.close(fig)
 
 # Fig. 3: tile size at n = 2000 on a P-core and an E-core.
-fig, ax = plt.subplots(figsize=(3.45, 1.95))
+fig, ax = plt.subplots(figsize=(3.45, 1.85))
 for label, kernel, color, style, name in (
         ("win_scalar", "tiled_ijk", BLUE, "-", "P-core, ijk in tile"),
         ("win_scalar", "tiled_ikj", ORANGE, "-", "P-core, ikj in tile"),
@@ -92,7 +92,7 @@ fig.savefig(OUT / "t2_tiles.png")
 plt.close(fig)
 
 # Fig. 4: the optimization ladder across matrix sizes.
-fig, ax = plt.subplots(figsize=(3.45, 2.25))
+fig, ax = plt.subplots(figsize=(3.45, 2.1))
 ladder = [("win_scalar", "kji", 0, AQUA, "kji (worst order)"),
           ("win_scalar", "ikj", 0, ORANGE, "ikj (best order)"),
           ("win_scalar", "tiled_ikj", 64, BLUE, "tiled ikj, T = 64"),
@@ -139,7 +139,7 @@ fig.savefig(OUT / "t4_repeat.png")
 plt.close(fig)
 
 # Fig. 5: matrix sizes around 1024 and 2048.
-fig, axes = plt.subplots(1, 2, figsize=(3.45, 1.8), sharey=True)
+fig, axes = plt.subplots(1, 2, figsize=(3.45, 1.7), sharey=True)
 for ax, (lo, hi, p2) in zip(axes, ((990, 1050, 1024), (1990, 2066, 2048))):
     for kernel, tile, color, name in (("jki", 0, AQUA, "jki"), ("ijk", 0, BLUE, "ijk"),
                                       ("tiled_ijk", 64, ORANGE, "tiled ijk, T = 64")):
