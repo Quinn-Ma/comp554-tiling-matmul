@@ -47,6 +47,8 @@ One P-core, nanoseconds per inner-loop iteration (time / n^3), n = 2000:
 | `scripts/hugepage_experiment.py` | 4 KB against 2 MB pages in WSL2, interleaved, best of three. |
 | `scripts/blas_reference.py` | OpenBLAS (from numpy) on one pinned thread, same units. |
 | `scripts/plot.py` | Draws `figures/*.png` and prints the best tile per size. |
+| `scripts/make_tiling_figures.py` | Draws the five figures of `report.pdf` from `results/results.csv` (into `report/figures/`). |
+| `report.pdf` | The final report (IEEE conference format). |
 | `results/results.csv` | Every measurement; the `label` column says which build, core and options. |
 | `results/machine.json` | Cache sizes of the test machine. |
 
