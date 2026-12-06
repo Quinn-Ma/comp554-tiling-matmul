@@ -1,0 +1,10 @@
+{
+  "cpu": "Intel Core Ultra 9 275HX, native Windows, one P-core",
+  "l1d_kb": 48,
+  "l2_kb": 3072,
+  "l3_kb": 36864,
+  "ecore_l1d_kb": 32,
+  "ecore_l2_kb": 4096,
+  "line_bytes": 64,
+  "source": "mm_scalar.exe --info (GetLogicalProcessorInformationEx): P-core L1d 48 KB 12-way, L2 3 MB 12-way; E-core L1d 32 KB 8-way, L2 4 MB 16-way shared by 4 cores; L3 36 MB 12-way shared by all 24 cores; 64-byte lines"
+}

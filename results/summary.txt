@@ -1,0 +1,9 @@
+win_scalar n=1000   tiled_ijk: best T=32 0.209 ns, untiled 0.486 ns, speedup 2.32x  tiled_ikj: best T=32 0.153 ns, untiled 0.261 ns, speedup 1.70x
+win_scalar n=1024   tiled_ijk: best T=16 0.274 ns, untiled 2.623 ns, speedup 9.57x  tiled_ikj: best T=24 0.211 ns, untiled 0.261 ns, speedup 1.24x
+win_scalar n=2000   tiled_ijk: best T=32 0.217 ns, untiled 1.414 ns, speedup 6.51x  tiled_ikj: best T=32 0.154 ns, untiled 0.581 ns, speedup 3.78x
+win_vec n=1000   tiled_ijk: best T=16 0.262 ns, untiled 0.772 ns, speedup 2.95x  tiled_ikj: best T=512 0.076 ns, untiled 0.160 ns, speedup 2.11x
+win_vec n=1024   tiled_ijk: best T=16 0.298 ns, untiled 2.618 ns, speedup 8.77x  tiled_ikj: best T=256 0.077 ns, untiled 0.160 ns, speedup 2.07x
+win_vec n=2000   tiled_ijk: best T=16 0.289 ns, untiled 1.427 ns, speedup 4.94x  tiled_ikj: best T=512 0.078 ns, untiled 0.239 ns, speedup 3.07x
+win_ecore_scalar n=1000   tiled_ijk: best T=24 0.221 ns, untiled 0.475 ns, speedup 2.15x  tiled_ikj: best T=24 0.218 ns, untiled 0.243 ns, speedup 1.11x
+win_ecore_scalar n=1024   tiled_ijk: best T=16 0.307 ns, untiled 2.428 ns, speedup 7.92x  tiled_ikj: best T=96 0.224 ns, untiled 0.248 ns, speedup 1.11x
+win_ecore_scalar n=2000   tiled_ijk: best T=32 0.234 ns, untiled 0.619 ns, speedup 2.64x  tiled_ikj: best T=32 0.218 ns, untiled 0.585 ns, speedup 2.68x
